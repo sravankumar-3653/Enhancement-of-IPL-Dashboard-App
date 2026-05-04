@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.latest-match-container {
+  background-color: #0f172a;
+  border-radius: 10px;
+  padding: 20px;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.latest-match-logo {
+  width: 120px;
+}
+
+@media screen and (max-width: 767px) {
+  .latest-match-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .latest-match-logo {
+    align-self: center;
+    margin: 20px 0;
+  }
+}

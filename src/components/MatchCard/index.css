@@ -1,0 +1,24 @@
+/* Write your CSS here */
+.match-card {
+  background-color: #0f172a;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+
+.match-logo {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.won {
+  color: #18ed66;
+}
+
+.lost {
+  color: #e31a1a;
+}
